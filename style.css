@@ -1,0 +1,261 @@
+/* CSS Variables for consistent theming */
+:root {
+    --primary-color: #4a6fa5;
+    --secondary-color: #6e9cd2;
+    --text-color: #333;
+    --bg-color: #f9f9f9;
+    --card-bg: #fff;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
+
+/* Dark mode theme variables */
+.dark-mode {
+    --primary-color: #6e9cd2;
+    --secondary-color: #4a6fa5;
+    --text-color: #f9f9f9;
+    --bg-color: #222;
+    --card-bg: #333;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* Reset default styles and set box-sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: var(--transition);
+}
+
+/* Base body styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    padding: 20px;
+}
+
+/* Header styles */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
+
+/* Heading styles */
+h1, h2, h3 {
+    margin-bottom: 15px;
+}
+
+/* Section container styles */
+section {
+    background-color: var(--card-bg);
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
+
+/* Button styles */
+button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+/* Counter display styles */
+.counter-display {
+    font-size: 24px;
+    margin: 15px 0;
+    text-align: center;
+}
+
+/* FAQ item styles */
+.faq-item {
+    margin-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* FAQ question styles */
+.faq-question {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* FAQ answer styles (hidden by default) */
+.faq-answer {
+    padding: 15px;
+    display: none;
+    background-color: rgba(78, 111, 165, 0.1);
+    border-radius: 0 0 4px 4px;
+}
+
+/* FAQ answer visible state */
+.faq-answer.show {
+    display: block;
+}
+
+/* Dropdown container styles */
+.dropdown {
+    position: relative;
+    display: inline-block;
+    margin: 10px 0;
+}
+
+/* Dropdown content (hidden by default) */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: var(--card-bg);
+    min-width: 160px;
+    box-shadow: var(--shadow);
+    z-index: 1;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+/* Dropdown menu item styles */
+.dropdown-content a {
+    color: var(--text-color);
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+/* Dropdown menu item hover effect */
+.dropdown-content a:hover {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Tab container styles */
+.tab-container {
+    margin-top: 20px;
+}
+
+/* Tab button container styles */
+.tab-buttons {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+/* Individual tab button styles */
+.tab-btn {
+    background-color: #ddd;
+    color: #444;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* Active tab button styles */
+.tab-btn.active {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* Tab content (hidden by default) */
+.tab-content {
+    display: none;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 0 0 4px 4px;
+}
+
+/* Active tab content styles */
+.tab-content.active {
+    display: block;
+}
+
+/* Form styles */
+form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Form group spacing */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* Label styles */
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Input field styles */
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+/* Error message styles */
+.error {
+    color: #e74c3c;
+    font-size: 14px;
+    margin-top: 5px;
+    display: none;
+}
+
+/* Success message styles */
+.success {
+    color: #2ecc71;
+    font-size: 16px;
+    margin-top: 15px;
+    display: none;
+}
+
+/* Color box for mouse events demo */
+.color-box {
+    width: 150px;
+    height: 150px;
+    margin: 20px auto;
+    background-color: #4a6fa5;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Footer styles */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    color: var(--text-color);
+}
